@@ -1,0 +1,16 @@
+{
+  "name": "oop-javascript-guide",
+  "version": "1.0.0",
+  "description": "Beginner-friendly JavaScript OOP examples and mini project",
+  "type": "module",
+  "scripts": {
+    "objects": "node src/01-objects.js",
+    "classes": "node src/02-classes.js",
+    "encapsulation": "node src/03-encapsulation.js",
+    "inheritance": "node src/04-inheritance.js",
+    "polymorphism": "node src/05-polymorphism.js",
+    "abstraction": "node src/06-abstraction.js",
+    "static": "node src/07-static.js",
+    "mini-project": "node src/mini-project/index.js"
+  }
+}

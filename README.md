@@ -104,7 +104,4 @@ Read the numbered examples in order, run each one, then change a name, number, o
 4. Add a `countEmployees()` method to `Company`.
 5. Try calling the static `Employee.printCompanyInfo()` from an employee instance. Why does it fail?
 
-## Important note
 
-This is an educational demo, not a production HR or payroll system. It does not persist data, authenticate users, or calculate tax/payroll.
-# OOP
